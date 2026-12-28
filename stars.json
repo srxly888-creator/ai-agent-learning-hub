@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27T08:21:02+00:00",
+  "date": "2026-12-28T09:26:38+00:00",
   "repos": {
-    "karpathy/autoresearch": 0
+    "karpathy/autoresearch": 103063
 ,
-    "666ghj/MiroFish": 0
+    "666ghj/MiroFish": 88935
 ,
-    "langchain-ai/langgraph": 0
+    "langchain-ai/langgraph": 46898
 ,
-    "assafelovic/gpt-researcher": 0
+    "assafelovic/gpt-researcher": 31374
 ,
-    "openai/swarm": 0
+    "openai/swarm": 22392
 ,
-    "volcengine/OpenViking": 0
+    "volcengine/OpenViking": 44178
 ,
-    "BUPT-GAMMA/MASFactory": 0
+    "BUPT-GAMMA/MASFactory": 575
 ,
-    "kangfenmao/cherry-studio": 0
+    "kangfenmao/cherry-studio": 69
 
   }
 }
